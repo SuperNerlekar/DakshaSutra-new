@@ -11,7 +11,7 @@ h2 {
      color:cornflowerblue;
 }
 p1 {
-     color:blue;
+     color:cornflowerblue;
 }
 p2 {
      color:aquamarine;
@@ -23,11 +23,24 @@ p4 {
      color:coral;
 }
 p5 {
-     color:cadetblue;
+     color:mediumpurple;
 }
 p6 {
      color:darkcyan;
 }
 p7 {
      color:darkturquoise;
+}
+
+a {
+     color:darkred;
+}
+img {
+     color:cadetblue;
+}
+p0 {
+     color:darkcyan;
+}
+p00 {
+     color:skyblue;
 }
